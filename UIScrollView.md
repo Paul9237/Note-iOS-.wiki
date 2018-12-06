@@ -15,7 +15,7 @@
 缺点：需要自己算contentSize(也可能有不需要算的方法，但我不知道。知道的大佬可以告知以下便于我修正)
 
 ```
- [self.mScrollView setContentSize:CGSizeMake(375.0f, 1000.0f)];
+    [self.mScrollView setContentSize:CGSizeMake(375.0f, 1000.0f)];
     for (int i = 0; i < 10; ++i) {
         int pointX = i * 100;
         CGRect frame = CGRectMake(100, pointX, 175.0f, 20.0f);
@@ -33,7 +33,7 @@
 缺点：需要多做一层嵌套
 
 ```
- UIView *container = [UIView new];
+    UIView *container = [UIView new];
     [self.mScrollView addSubview:container];
 
     [container mas_makeConstraints:^(MASConstraintMaker *make) {
