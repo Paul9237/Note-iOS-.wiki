@@ -6,7 +6,7 @@
 每个 NavigationController 可以理解为一个界面栈，不断往里面pushViewController就形成了一连串的前后关系，有了先后关系才会存在顶部的导航栏以及Back按键，所以，想在栈里面不断放新的ViewController就是不断调用 navigationController 的 pushViewController，这是他的核心api。
 
 ### 如果是故事板，则需要在故事板中两个界面增加一条跳转线，并给跳转线增加id，如下"planDetail"。<br>
-[self performSegueWithIdentifier] 则大致等于 [self.navigationController pushViewController]
+```[self performSegueWithIdentifier]``` 则大致等于 ```[self.navigationController pushViewController]```
 
 ```
     UIViewController *controller = [PlanDetailViewController new];
