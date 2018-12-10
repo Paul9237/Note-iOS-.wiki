@@ -17,6 +17,6 @@
 参数的传递则是在 ```prepareForSegue``` 方法中进行，通过 ```segue.destinationViewController`` 拿到目标viewController，然后直接设置参数，参数反传同理，通过设置回调将参数带回来。
 
 ### 3. 关闭。
-由于理解了2中说的 NavigationController 是一个栈，那么就能理解这里使用的是```[self.navigationController popViewControllerAnimated]```来进行退出，而不是```[self dismissViewControllerAnimated]```<br>
+由于理解了2中说的 NavigationController 是一个栈，那么就能理解这里想要退出当前界面，回到栈里面的前一个界面使用的应该是```[self.navigationController popViewControllerAnimated]```来进行退出，而不是```[self dismissViewControllerAnimated]```<br>
 
 ``` dismissViewControllerAnimated``` 和 ```presentViewControllerAnimated``` 是成对出现的
